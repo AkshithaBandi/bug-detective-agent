@@ -21,15 +21,16 @@ The system combines Python static analysis, a Large Language Model (LLM), and is
 ## 📸 Project Screenshots
 
 ### Dashboard
-![Bug Detective Dashboard](<img width="952" height="435" alt="Screenshot 2026-12-12 224822" src="https://github.com/user-attachments/assets/8f8a7783-1a14-4259-b559-03420f8f8526" />
-)
 
-### Code Input , Bug Detection & Analysis
-![Python Code Input](<img width="926" height="438" alt="Screenshot 2026-12-12 223226" src="https://github.com/user-attachments/assets/a1562708-8e9f-4fc5-b407-d65045ffd321" />
-)
+<img src="https://github.com/user-attachments/assets/8f8a7783-1a14-4259-b559-03420f8f8526" width="950" alt="Bug Detective Dashboard" />
+
+### Code Input, Bug Detection & Analysis
+
+<img src="https://github.com/user-attachments/assets/a1562708-8e9f-4fc5-b407-d65045ffd321" width="950" alt="Python Code Input and Bug Analysis" />
 
 ### Corrected Code & Test Verification
-![Corrected Code](![Uploading Screenshot 2026-12-12 223237.png…]()
+
+<img width="950" height="443" alt="Screenshot 2026-12-12 223237" src="https://github.com/user-attachments/assets/d6ea2c48-1e4e-49a3-ac43-57a090ae09ee" />
 )
 
 ## 🏗️ System Architecture
