@@ -18,6 +18,20 @@ The system combines Python static analysis, a Large Language Model (LLM), and is
 - **Solution Verification:** Runs generated test cases and reports whether they pass or fail.
 - **Interactive Dashboard:** Provides a React-based interface to view debugging results.
 
+## 📸 Project Screenshots
+
+### Dashboard
+![Bug Detective Dashboard](<img width="952" height="435" alt="Screenshot 2026-12-12 224822" src="https://github.com/user-attachments/assets/8f8a7783-1a14-4259-b559-03420f8f8526" />
+)
+
+### Code Input , Bug Detection & Analysis
+![Python Code Input](<img width="926" height="438" alt="Screenshot 2026-12-12 223226" src="https://github.com/user-attachments/assets/a1562708-8e9f-4fc5-b407-d65045ffd321" />
+)
+
+### Corrected Code & Test Verification
+![Corrected Code](![Uploading Screenshot 2026-12-12 223237.png…]()
+)
+
 ## 🏗️ System Architecture
 
 ```text
