@@ -31,7 +31,12 @@ The system combines Python static analysis, a Large Language Model (LLM), and is
 ### Corrected Code & Test Verification
 
 <img width="950" height="443" alt="Screenshot 2026-12-12 223237" src="https://github.com/user-attachments/assets/d6ea2c48-1e4e-49a3-ac43-57a090ae09ee" />
-)
+
+<img width="951" height="432" alt="Screenshot 2026-12-13 174228" src="https://github.com/user-attachments/assets/1c7d523a-4187-474f-9b09-a9051de24131" />
+
+<img width="953" height="432" alt="Screenshot 2026-12-13 174243" src="https://github.com/user-attachments/assets/09eb4e6a-893c-48ce-bda6-d6683d561c4d" />
+
+
 
 ## 🏗️ System Architecture
 
